@@ -38,4 +38,4 @@ def koordinat_goster(x, y):
 
 screen.onscreenclick(koordinat_goster)
 isinal()
-screen.mainloop()
+screen.mainloop()#bitiş
